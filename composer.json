@@ -1,0 +1,16 @@
+{
+  "name": "escola/api-matriculas",
+  "description": "API RESTful de matrículas escolares em PHP, MVC, Service, DAO e MySQL",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-json": "*"
+  },
+  "autoload": {"psr-4": {"App\\": "src/"}},
+  "scripts": {
+    "serve": "php -S 127.0.0.1:8080 -t public public/router.php",
+    "test": "python3 tests/integration.py --base-url http://127.0.0.1:8080"
+  }
+}

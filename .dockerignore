@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+vendor
+*.log
+__pycache__
+coverage
+.idea
+.vscode
+monolito-java
