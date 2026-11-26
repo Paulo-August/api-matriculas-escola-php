@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+/vendor/
+*.log
+__pycache__/
+.DS_Store
+/coverage/
+/.idea/
+/.vscode/
+**/target/
+**/*.class
